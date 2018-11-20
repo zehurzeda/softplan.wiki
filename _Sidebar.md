@@ -1,0 +1,5 @@
+<p align="center">
+  <p align="center">
+    <img src="https://github.com/zehurzeda/softplan/blob/master/frontend/src/assets/images/softplan_logo.png"/>
+  </p>
+</p>
