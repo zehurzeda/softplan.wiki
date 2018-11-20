@@ -10,3 +10,4 @@ Este projeto se trata de uma implementação realizada pelo [desenvolvedor](http
   * [Suposições](https://github.com/zehurzeda/softplan/wiki/Suposi%C3%A7%C3%B5es)
   * [Tecnologias Utilizadas](https://github.com/zehurzeda/softplan/wiki/Tecnologias-Utilizadas)
   * [Modelo de Dados](https://github.com/zehurzeda/softplan/wiki/Modelo-de-dados)
+  * [Decisões Arquiteturais](https://github.com/zehurzeda/softplan/wiki/Decisoes-Arquiteturais)
