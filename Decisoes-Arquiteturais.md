@@ -5,7 +5,7 @@ Este documento concentra um relato com todas as decisões arquiteturais tomadas 
 ## Back-end
 
 #### Spring boot
-Além de ser um dos itens opcional do escopo do [desafio](https://github.com/provas-softplan/implementador-fullstack), optei pelo desenvolvimento em java utilizando o framework spring (mais especificamente o spring boot) e suas ferramentas para facilitar e agilizar o desenvolvimento do back-end da aplicação.
+Além de ser um dos itens opcional do [escopo](https://github.com/provas-softplan/implementador-fullstack#escopo-do-desafio) do desafio, optei pelo desenvolvimento em java utilizando o framework spring (mais especificamente o spring boot) e suas ferramentas para facilitar e agilizar o desenvolvimento do back-end da aplicação.
 
 #### JWT
 Por se tratar de um sistema que utilza login, optei por utilizar o jwt por, além de ser uma opção relativamente segura (quando é usado o certificado SSL), ser bem simples de implementar a autenticação e autorização tanto no back quando no front-end.
@@ -13,7 +13,7 @@ Por se tratar de um sistema que utilza login, optei por utilizar o jwt por, alé
 ## Front-end
 
 #### Angular
-Optei por utilizar o angular, pois é uma ferramenta que estou mais familiarizado, pois trabalho com ela todos os dias, portanto o desenvolvimento seria menos dispendioso, o [desafio](https://github.com/provas-softplan/implementador-fullstack) tinha como escopo preferêncial a utilização do [react](https://reactjs.org/)
+Optei por utilizar o angular, pois é uma ferramenta que estou mais familiarizado, pois trabalho com ela todos os dias, portanto o desenvolvimento seria menos dispendioso, o desafio tinha como [escopo](https://github.com/provas-softplan/implementador-fullstack#escopo-do-desafio) preferêncial a utilização do [react](https://reactjs.org/)
 
 ## Testes
 
