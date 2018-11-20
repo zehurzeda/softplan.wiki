@@ -11,4 +11,4 @@
 * Documents
   * [Suposições](https://github.com/zehurzeda/softplan/wiki/Suposi%C3%A7%C3%B5es)
   * [Tecnologias Utilizadas](https://github.com/zehurzeda/softplan/wiki/Tecnologias-Utilizadas)
-  * [Modelo de Dados](https://github.com/yagozardo/RegistroPontoOnline/wiki/Modelo-de-Dados)
+  * [Modelo de Dados](https://github.com/zehurzeda/softplan/wiki/Modelo-de-dados)
