@@ -1,5 +1,5 @@
-<p align="center" style="background-color: black">
-  <p align="center" style="background-color: black">
-    <img src="https://github.com/zehurzeda/softplan/blob/master/frontend/src/assets/images/softplan_logo.png"/>
+<p align="center">
+  <p align="center">
+    <img src="https://github.com/zehurzeda/softplan/blob/master/frontend/src/assets/images/logo_softplan_rgb_versao_cor_oficial.png"/>
   </p>
 </p>
